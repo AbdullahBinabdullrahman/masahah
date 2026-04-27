@@ -56,6 +56,109 @@
   },
   "common": {
     "comingSoon": "قريباً",
-    "loading": "جارٍ التحميل…"
+    "loading": "جارٍ التحميل…",
+    "back": "رجوع",
+    "continue": "متابعة"
+  },
+  "book": {
+    "title": "أكمل حجزك",
+    "period": "نوع الحجز",
+    "hour": "بالساعة",
+    "day": "باليوم",
+    "month": "بالشهر",
+    "start": "تاريخ البدء",
+    "units": "عدد الوحدات",
+    "guests": "عدد الأشخاص",
+    "discountCode": "رمز الخصم (اختياري)",
+    "apply": "طبّق",
+    "subtotal": "المجموع الفرعي",
+    "discount": "الخصم",
+    "vat": "الضريبة (15%)",
+    "total": "الإجمالي",
+    "confirm": "ادفع وأكّد الحجز",
+    "needSignIn": "سجّل الدخول لإكمال الحجز",
+    "thanks": "تم تأكيد حجزك",
+    "thanksBody": "أرسلنا التفاصيل إلى بريدك. اطلع على الحجز في أي وقت من صفحتك.",
+    "viewMyBookings": "عرض حجوزاتي",
+    "errorBlocked": "هذه المساحة غير متاحة في التوقيت الذي اخترته."
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "nav": {
+      "overview": "نظرة عامة",
+      "spaces": "المساحات",
+      "bookings": "الحجوزات",
+      "settings": "الإعدادات"
+    },
+    "noOrg": "لم يتم ربطك بمزوّد بعد. تواصل معنا لتفعيل حسابك كمزوّد.",
+    "stats": {
+      "spaces": "إجمالي المساحات",
+      "branches": "الفروع",
+      "upcoming": "حجوزات قادمة",
+      "revenue": "إيرادات الشهر"
+    },
+    "recent": "أحدث الحجوزات",
+    "spacesTable": {
+      "name": "الاسم",
+      "branch": "الفرع",
+      "type": "النوع",
+      "capacity": "السعة",
+      "status": "الحالة"
+    }
+  },
+  "admin": {
+    "title": "إدارة المنصة",
+    "providers": "المزوّدون",
+    "pendingProviders": "مزوّدون بانتظار التفعيل",
+    "activate": "فعّل",
+    "noPending": "لا يوجد مزوّدون بانتظار التفعيل."
+  },
+  "me": {
+    "title": "حجوزاتي",
+    "empty": "لا توجد حجوزات بعد. ابدأ بتصفّح المساحات.",
+    "browse": "تصفّح المساحات",
+    "from": "من",
+    "to": "إلى"
+  },
+  "space": {
+    "amenities": "المرافق",
+    "about": "عن المساحة",
+    "pricing": "الأسعار",
+    "perHour": "لكل ساعة",
+    "perDay": "لكل يوم",
+    "perMonth": "لكل شهر",
+    "bookNow": "احجز الآن",
+    "instant": "حجز فوري",
+    "approval": "بموافقة المزوّد",
+    "capacityShort": "يستوعب {count}",
+    "seatsAvailable": "{count} مقعداً متاحاً"
+  },
+  "search": {
+    "title": "تصفّح المساحات",
+    "resultsCount": "{count, plural, =0 {لا توجد نتائج} one {نتيجة واحدة} two {نتيجتان} few {{count} نتائج} many {{count} نتيجة} other {{count} نتيجة}}",
+    "filters": {
+      "city": "المدينة",
+      "anyCity": "كل المدن",
+      "type": "النوع",
+      "anyType": "كل الأنواع",
+      "capacity": "السعة",
+      "anyCapacity": "أي عدد",
+      "clear": "مسح الفلاتر"
+    },
+    "empty": "لم نجد مساحات تطابق بحثك. جرّب توسيع الفلاتر."
+  },
+  "auth": {
+    "signInTitle": "أهلاً بك في مساحة",
+    "signInSubtitle": "أدخل بريدك الإلكتروني وسنرسل لك رابط دخول.",
+    "emailLabel": "البريد الإلكتروني",
+    "emailPlaceholder": "name@example.com",
+    "sendLink": "أرسل رابط الدخول",
+    "google": "متابعة عبر جوجل",
+    "apple": "متابعة عبر آبل",
+    "providersComingSoon": "تسجيل الدخول عبر جوجل وآبل قادم قريباً",
+    "checkEmailTitle": "تحقّق من بريدك",
+    "checkEmailBody": "أرسلنا رابط دخول إلى بريدك الإلكتروني. اضغط على الرابط من نفس الجهاز خلال 24 ساعة.",
+    "didntReceive": "لم يصلك شيء؟",
+    "tryAgain": "أعد المحاولة"
   }
 }

@@ -1,6 +1,12 @@
 import "server-only";
 import { redirect } from "next/navigation";
+import { getLocale } from "next-intl/server";
 import { auth } from "./auth";
+
+async function localePath(path: string) {
+  const locale = await getLocale();
+  return `/${locale}${path}`;
+}
 
 export async function getCurrentUser() {
   const session = await auth();
@@ -9,7 +15,7 @@ export async function getCurrentUser() {
 
 export async function requireUser() {
   const user = await getCurrentUser();
-  if (!user) redirect("/sign-in");
+  if (!user) redirect(await localePath("/sign-in"));
   return user;
 }
 
@@ -23,6 +29,6 @@ export async function requireOrgRole(_orgId: string, _required: string) {
 
 export async function requireAdmin() {
   const user = await requireUser();
-  if (!(user as { isAdmin?: boolean }).isAdmin) redirect("/");
+  if (!(user as { isAdmin?: boolean }).isAdmin) redirect(await localePath("/"));
   return user;
 }

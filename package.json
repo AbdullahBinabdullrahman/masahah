@@ -11,8 +11,9 @@
     "db:up": "docker compose up -d postgres",
     "db:down": "docker compose down",
     "db:psql": "docker compose exec postgres psql -U masahah -d masahah",
-    "db:migrate": "tsx lib/db/migrate.ts",
+    "db:migrate": "tsx --env-file=.env.local lib/db/migrate.ts",
     "db:reset": "docker compose exec postgres psql -U masahah -d postgres -c 'drop database if exists masahah; create database masahah;' && pnpm db:migrate",
+    "db:seed": "tsx --env-file=.env.local lib/db/seed.ts",
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {

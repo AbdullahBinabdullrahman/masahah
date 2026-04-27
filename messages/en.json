@@ -56,6 +56,109 @@
   },
   "common": {
     "comingSoon": "Coming soon",
-    "loading": "Loading…"
+    "loading": "Loading…",
+    "back": "Back",
+    "continue": "Continue"
+  },
+  "book": {
+    "title": "Complete your booking",
+    "period": "Booking type",
+    "hour": "Hourly",
+    "day": "Daily",
+    "month": "Monthly",
+    "start": "Start date",
+    "units": "How many",
+    "guests": "Guests",
+    "discountCode": "Discount code (optional)",
+    "apply": "Apply",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "vat": "VAT (15%)",
+    "total": "Total",
+    "confirm": "Pay and confirm",
+    "needSignIn": "Sign in to complete booking",
+    "thanks": "Booking confirmed",
+    "thanksBody": "We sent the details to your inbox. View it any time on your bookings page.",
+    "viewMyBookings": "View my bookings",
+    "errorBlocked": "This space is no longer available for the time you picked."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "nav": {
+      "overview": "Overview",
+      "spaces": "Spaces",
+      "bookings": "Bookings",
+      "settings": "Settings"
+    },
+    "noOrg": "You're not linked to a provider yet. Contact us to activate your provider account.",
+    "stats": {
+      "spaces": "Total spaces",
+      "branches": "Branches",
+      "upcoming": "Upcoming bookings",
+      "revenue": "This month's revenue"
+    },
+    "recent": "Recent bookings",
+    "spacesTable": {
+      "name": "Name",
+      "branch": "Branch",
+      "type": "Type",
+      "capacity": "Capacity",
+      "status": "Status"
+    }
+  },
+  "admin": {
+    "title": "Platform admin",
+    "providers": "Providers",
+    "pendingProviders": "Pending providers",
+    "activate": "Activate",
+    "noPending": "No providers pending activation."
+  },
+  "me": {
+    "title": "My bookings",
+    "empty": "No bookings yet. Start by browsing spaces.",
+    "browse": "Browse spaces",
+    "from": "From",
+    "to": "To"
+  },
+  "space": {
+    "amenities": "Amenities",
+    "about": "About this space",
+    "pricing": "Pricing",
+    "perHour": "per hour",
+    "perDay": "per day",
+    "perMonth": "per month",
+    "bookNow": "Book now",
+    "instant": "Instant book",
+    "approval": "Provider approval",
+    "capacityShort": "Seats {count}",
+    "seatsAvailable": "{count} seats available"
+  },
+  "search": {
+    "title": "Browse spaces",
+    "resultsCount": "{count, plural, =0 {No results} one {1 result} other {{count} results}}",
+    "filters": {
+      "city": "City",
+      "anyCity": "All cities",
+      "type": "Type",
+      "anyType": "All types",
+      "capacity": "Capacity",
+      "anyCapacity": "Any size",
+      "clear": "Clear filters"
+    },
+    "empty": "No spaces match your search. Try widening your filters."
+  },
+  "auth": {
+    "signInTitle": "Welcome to masahah",
+    "signInSubtitle": "Enter your email and we'll send you a sign-in link.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@example.com",
+    "sendLink": "Send sign-in link",
+    "google": "Continue with Google",
+    "apple": "Continue with Apple",
+    "providersComingSoon": "Google and Apple sign-in coming soon",
+    "checkEmailTitle": "Check your email",
+    "checkEmailBody": "We sent a sign-in link to your email. Open it on this device within 24 hours.",
+    "didntReceive": "Didn't receive it?",
+    "tryAgain": "Try again"
   }
 }
