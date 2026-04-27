@@ -1,0 +1,22 @@
+# Local Postgres for masahah dev. Mirrors Railway's Postgres feature set.
+# Use `pnpm db:up` and `pnpm db:migrate`.
+services:
+  postgres:
+    image: postgres:16
+    container_name: masahah-postgres
+    restart: unless-stopped
+    ports:
+      - "54322:5432"
+    environment:
+      POSTGRES_USER: masahah
+      POSTGRES_PASSWORD: masahah
+      POSTGRES_DB: masahah
+    volumes:
+      - masahah_pg:/var/lib/postgresql/data
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_preload_libraries=pg_stat_statements"
+
+volumes:
+  masahah_pg:

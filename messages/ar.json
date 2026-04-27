@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "name": "مساحة",
+    "tagline": "احجز مساحتك بكل سلاسة"
+  },
+  "nav": {
+    "howItWorks": "كيف يعمل",
+    "forProviders": "للمزوّدين",
+    "signIn": "تسجيل الدخول",
+    "browseSpaces": "تصفّح المساحات",
+    "language": "English"
+  },
+  "home": {
+    "heroEyebrow": "مساحات عمل في الخليج",
+    "heroTitle": "ابحث عن مساحتك التالية",
+    "heroSubtitle": "بالساعة، أو باليوم، أو بالشهر — احجز فوراً.",
+    "heroCta": "تصفّح المساحات",
+    "search": {
+      "city": "المدينة",
+      "anyCity": "أي مدينة",
+      "dates": "التواريخ",
+      "anyDates": "أي تاريخ",
+      "type": "النوع",
+      "anyType": "كل الأنواع",
+      "submit": "ابحث",
+      "stickyHint": "ابحث عن المساحة المثالية"
+    },
+    "spaceTypes": {
+      "hot_desk": "مقاعد مشتركة",
+      "private_office": "مكتب خاص",
+      "meeting_room": "غرفة اجتماعات",
+      "dedicated_desk": "مكتب شهري"
+    },
+    "collections": {
+      "title": "مجموعات مختارة",
+      "subtitle": "أماكن انتقاها فريق مساحة لك",
+      "quietRiyadh": "مساحات هادئة في الرياض",
+      "meetingHourly": "غرف اجتماعات بالساعة",
+      "monthlyJeddah": "مكاتب شهرية في جدة"
+    },
+    "valueProps": {
+      "title": "لماذا مساحة؟",
+      "instant": {
+        "title": "حجز فوري",
+        "body": "اختر، ادفع، ادخل. بدون انتظار موافقات."
+      },
+      "verified": {
+        "title": "مساحات موثّقة",
+        "body": "نعتمد كل مزوّد قبل النشر."
+      },
+      "flexible": {
+        "title": "بمرونة كاملة",
+        "body": "ساعة، يوم، أو شهر — أنت تختار."
+      }
+    }
+  },
+  "common": {
+    "comingSoon": "قريباً",
+    "loading": "جارٍ التحميل…"
+  }
+}

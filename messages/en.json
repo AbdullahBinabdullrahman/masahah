@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "name": "masahah",
+    "tagline": "Book your space, seamlessly."
+  },
+  "nav": {
+    "howItWorks": "How it works",
+    "forProviders": "For providers",
+    "signIn": "Sign in",
+    "browseSpaces": "Browse spaces",
+    "language": "العربية"
+  },
+  "home": {
+    "heroEyebrow": "Workspaces across the Gulf",
+    "heroTitle": "Find your next workspace",
+    "heroSubtitle": "By the hour, day, or month — book instantly.",
+    "heroCta": "Browse spaces",
+    "search": {
+      "city": "City",
+      "anyCity": "Any city",
+      "dates": "Dates",
+      "anyDates": "Any dates",
+      "type": "Type",
+      "anyType": "Any type",
+      "submit": "Search",
+      "stickyHint": "Find the perfect space"
+    },
+    "spaceTypes": {
+      "hot_desk": "Hot desks",
+      "private_office": "Private offices",
+      "meeting_room": "Meeting rooms",
+      "dedicated_desk": "Monthly desks"
+    },
+    "collections": {
+      "title": "Featured collections",
+      "subtitle": "Hand-picked spaces from the masahah team",
+      "quietRiyadh": "Quiet rooms in Riyadh",
+      "meetingHourly": "Meeting rooms by the hour",
+      "monthlyJeddah": "Monthly desks in Jeddah"
+    },
+    "valueProps": {
+      "title": "Why masahah?",
+      "instant": {
+        "title": "Instant booking",
+        "body": "Pick, pay, walk in. No waiting on approvals."
+      },
+      "verified": {
+        "title": "Verified spaces",
+        "body": "Every provider is vetted before they go live."
+      },
+      "flexible": {
+        "title": "Fully flexible",
+        "body": "Hour, day, or month — your call."
+      }
+    }
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "loading": "Loading…"
+  }
+}
